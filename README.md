@@ -162,16 +162,16 @@ INSERT INTO transaksi_keluar (id_barang, jumlah, tanggal, tujuan, penerima) VALU
 | :--- | :--- | :--- | :--- |
 | **Modul 2** | CREATE | Tabel `kategori`, `barang`, `transaksi_masuk`, `transaksi_keluar`, `user` di `schema.sql` | [x] |
 | **Modul 2** | ALTER | Komentar/Instruksi ALTER lokasi_rak dan stok_minimum | [x] |
-| **Modul 3** | INSERT | Form Tambah Barang, Form Barang Masuk, Form Barang Keluar | [ ] |
-| **Modul 3** | SELECT | Halaman Dashboard, CRUD Barang, Riwayat Transaksi, Laporan | [ ] |
-| **Modul 3** | UPDATE | Form Edit Barang, Update stok otomatis saat transaksi masuk/keluar | [ ] |
-| **Modul 3** | DELETE | Hapus Barang dengan konfirmasi | [ ] |
-| **Modul 4** | LOWER() | Fitur pencarian barang case-insensitive | [ ] |
-| **Modul 4** | CONCAT() | Generate kode transaksi atau detail transaksi | [ ] |
-| **Modul 5** | COUNT() | Statistik Total Jenis Barang, Jumlah Kategori Tanpa Barang | [ ] |
-| **Modul 5** | SUM() | Statistik Total Stok di Dashboard & Laporan Stok Kategori | [ ] |
-| **Modul 5** | AVG() | Rata-rata stok per kategori di Laporan | [ ] |
-| **Modul 5** | MAX() / MIN() | Penentuan stok minimum & pencarian stok ekstrim jika dibutuhkan | [ ] |
-| **Modul 5** | GROUP BY | Agregasi data barang per kategori di Laporan | [ ] |
-| **Modul 6** | INNER JOIN | Relasi barang dengan kategori di data barang & laporan | [ ] |
-| **Modul 6** | LEFT JOIN | Menampilkan kategori yang belum memiliki barang sama sekali | [ ] |
+| **Modul 3** | INSERT | Form Tambah Barang, Form Barang Masuk, Form Barang Keluar | [x] |
+| **Modul 3** | SELECT | Halaman Dashboard, CRUD Barang, Riwayat Transaksi, Laporan | [x] |
+| **Modul 3** | UPDATE | Form Edit Barang, Update stok otomatis saat transaksi masuk/keluar | [x] |
+| **Modul 3** | DELETE | Hapus Barang dengan konfirmasi | [x] |
+| **Modul 4** | LOWER() | Fitur pencarian barang case-insensitive | [x] |
+| **Modul 4** | CONCAT() | Generate kode transaksi atau detail transaksi | [x] |
+| **Modul 5** | COUNT() | Statistik Total Jenis Barang, Jumlah Kategori Tanpa Barang | [x] |
+| **Modul 5** | SUM() | Statistik Total Stok di Dashboard & Laporan Stok Kategori | [x] |
+| **Modul 5** | AVG() | Rata-rata stok per kategori di Laporan | [x] |
+| **Modul 5** | MAX() / MIN() | Penentuan stok minimum & pencarian stok ekstrim jika dibutuhkan | [x] |
+| **Modul 5** | GROUP BY | Agregasi data barang per kategori di Laporan | [x] |
+| **Modul 6** | INNER JOIN | Relasi barang dengan kategori di data barang & laporan | [x] |
+| **Modul 6** | LEFT JOIN | Menampilkan kategori yang belum memiliki barang sama sekali | [x] |

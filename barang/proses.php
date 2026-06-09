@@ -1,4 +1,5 @@
 <?php
+/** @var mysqli $conn */
 // barang/proses.php
 session_start();
 

@@ -1,4 +1,5 @@
 <?php
+/** @var mysqli $conn */
 // transaksi/masuk.php
 session_start();
 

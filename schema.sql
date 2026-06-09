@@ -92,7 +92,7 @@ INSERT INTO kategori (nama_kategori) VALUES
 ('Furniture'),
 ('Alat Kebersihan');
 
--- Insert user (password: admin123 / staff123 - sudah di-hash dengan password_hash)
+-- Insert user (password: admin123 / staff123 - di-hash dengan password_hash)
 INSERT INTO user (username, email, password, role) VALUES
 ('admin', 'admin@gudang.com', '$2y$10$Ih5qWRbwAboDhfcTZImMgOZpu0HllCcVMMo1bIXq6lU5i3q7NXDDy', 'admin'),
 ('staff_gudang', 'staff@gudang.com', '$2y$10$iNA0xWIYEzX46ISD6IC/HOdChHcah47p1BdGYUeCvhkPFuJYnIKyG', 'staff');

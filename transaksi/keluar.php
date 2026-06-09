@@ -1,4 +1,5 @@
 <?php
+/** @var mysqli $conn */
 // transaksi/keluar.php
 session_start();
 

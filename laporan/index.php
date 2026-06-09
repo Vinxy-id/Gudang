@@ -1,4 +1,5 @@
 <?php
+/** @var mysqli $conn */
 // laporan/index.php
 session_start();
 
@@ -314,7 +315,7 @@ $result_laporan_right = mysqli_query($conn, $sql_laporan_right);
             </div>
 
             <!-- 4. BUKTI QUERY SQL UNTUK PRESENTASI UAS -->
-            <div class="col-12">
+            <!-- <div class="col-12">
                 <div class="card bg-white border border-secondary border-opacity-50">
                     <div class="card-header bg-white border-bottom py-3 px-4">
                         <h5 class="fw-bold text-primary mb-0">
@@ -348,7 +349,7 @@ $result_laporan_right = mysqli_query($conn, $sql_laporan_right);
                         </div>
                     </div>
                 </div>
-            </div>
+            </div> -->
         </div>
 
     </div>
